@@ -1,1 +1,28 @@
+# Local data files
 data/brfss_2022.csv
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
